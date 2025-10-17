@@ -3,3 +3,32 @@
 @tailwind utilities;
 
 html { scroll-behavior: smooth; }
+
+        .animate-float-rotate {
+          animation: floatRotate 6s ease-in-out infinite;
+          transform-origin: center center;
+        }
+
+        @keyframes floatRotate {
+          0% {
+            transform: translateY(0px) rotateZ(0deg);
+          }
+          25% {
+            transform: translateY(-10px) rotateZ(1deg);
+          }
+          50% {
+            transform: translateY(-15px) rotateZ(0deg);
+          }
+          75% {
+            transform: translateY(-10px) rotateZ(-1deg);
+          }
+          100% {
+            transform: translateY(0px) rotateZ(0deg);
+          }
+        }
+
+        /* Gradient border effect for map container */
+        .border-gradient-to-r {
+          border-image-slice: 1;
+          border-image-source: linear-gradient(to right, #3b82f6, #8b5cf6, #ec4899);
+        }

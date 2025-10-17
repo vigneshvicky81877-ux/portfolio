@@ -1,9 +1,13 @@
-import React from 'react'
+import React from "react";
 
 export default function Hero() {
   return (
-    <section id="home" className="min-h-[70vh] flex items-center py-16">
-      <div className="w-full">
+    <section
+      id="home"
+      className="min-h-[70vh] flex flex-col md:flex-row items-center justify-between gap-10 py-10"
+    >
+      {/* Left Side — Text Content */}
+      <div className="md:w-1/2 w-full">
         <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
           Hi, I'm Vignesh Perumal
         </h1>
@@ -11,12 +15,7 @@ export default function Hero() {
           Software Developer
         </p>
         <p className="max-w-2xl leading-relaxed mb-6 text-gray-700 dark:text-gray-300">
-          I'm a Software Developer with 2.9 years of experience in web development and
-          eCommerce platform customization. Proficient in building responsive web applications
-          using React.js and WordPress, with strong expertise in PHP, BigCommerce, and plugin/theme
-          customization. Skilled in both front-end and back-end technologies including HTML, CSS/SCSS,
-          JavaScript, jQuery, and SQL. Adept at delivering scalable, user-centric digital solutions and
-          collaborating effectively with cross-functional teams to achieve business objectives.
+         I'm a passionate Software Developer with hands-on experience in coding, designing, and developing responsive, user-centric web applications. I'm passionate about transforming ideas into efficient, scalable, and visually refined digital solutions. With a strong focus on code quality, performance, and user experience, I strive to deliver work that blends technical precision with creative problem-solving.
         </p>
 
         {/* Buttons */}
@@ -29,7 +28,7 @@ export default function Hero() {
             Download Resume
           </a>
           <a
-            href="GitHub.url"
+            href="https://github.com/vigneshvicky81877-ux" // <-- Replace with your actual GitHub profile link
             target="_blank"
             rel="noreferrer"
             className="px-6 py-3 border rounded hover:bg-gray-100 dark:hover:bg-gray-700 transition"
@@ -38,6 +37,15 @@ export default function Hero() {
           </a>
         </div>
       </div>
+
+      {/* Right Side — Profile Image */}
+      <div className="md:w-1/2 w-full flex justify-center vignes">
+        <img
+          src="/profile_image-1.JPG" // <-- Replace with your actual image path (e.g. /assets/profile.jpg)
+          alt="Vignesh Perumal"
+          className="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full shadow-lg border-4 border-blue-500"
+        />
+      </div>
     </section>
-  )
+  );
 }

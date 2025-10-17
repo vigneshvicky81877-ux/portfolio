@@ -10,7 +10,7 @@ import Footer from './components/Footer'
 
 function App() {
   // Dark mode toggle
-  const [dark, setDark] = useState(false)
+  const [dark, setDark] = useState(true)
 
   useEffect(() => {
     if (dark) {

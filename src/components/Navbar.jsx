@@ -7,7 +7,7 @@ export default function Navbar({ dark, setDark }) {
     <nav className="sticky top-0 z-40 backdrop-blur bg-white/60 dark:bg-gray-800/60 border-b dark:border-gray-700">
       <div className="container mx-auto px-6 py-3 flex items-center justify-between">
         {/* Logo / Name */}
-        <div className="font-bold text-lg">Vignesh Perumal</div>
+        <div className="font-bold text-lg">Vignesh | Portfolio</div>
 
         {/* Navigation Links */}
         <div className="hidden md:flex items-center space-x-6">
