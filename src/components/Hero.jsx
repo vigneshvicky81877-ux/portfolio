@@ -8,9 +8,9 @@ export default function Hero() {
     >
       {/* Left Side — Text Content */}
       <div className="md:w-1/2 w-full">
-        <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-          Hi, I'm Vignesh Perumal
-        </h1>
+        <h2 className="text-4xl md:text-4xl font-extrabold italic  mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 tracking-wide">
+  Hi, I'm Vignesh Perumal
+</h2>
         <p className="text-xl text-gray-600 dark:text-gray-300 mb-4">
           Software Developer
         </p>
