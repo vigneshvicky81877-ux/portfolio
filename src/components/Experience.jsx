@@ -4,14 +4,14 @@ import { motion } from "framer-motion";
 export default function Experience() {
   const experiences = [
     {
-      company: "KM Digi Commerce",
-      role: "Software Developer",
-      date: "Oct 2024 - Jun 2025 | Chennai, India",
+      company: "Tata Consultaney Services (Munvel Business Solutions Pvt. Ltd.)",
+      role: "FullStack Developer",
+      date: "June 2024 - Present | Bengaluru, India",
       points: [
-        "Developed responsive web applications using React.js ensuring cross-device compatibility.",
-        "Customized WordPress themes and integrated plugins to enhance website functionality.",
-        "Built reusable UI components using React.js for better maintainability and performance.",
-        "Optimized website performance for SEO and speed enhancements.",
+        "Designed and developed a centralized Product Information Management (PIM) application using React.js, Node.js, and Express.js to manage product data across multiple eCommerce platforms.",
+        "Built modules for product creation, inventory management, category management, bulk product uploads using CSV/Excel/ZIP files, and image processing.",
+        "Integrated Shopify Admin APIs for automated product synchronization, inventory updates, and catalog publishing.",
+        "Implemented JWT authentication, role-based access control, responsive dashboards, advanced search and AWS S3-based image storage while following Agile development practices.",
         "Collaborated with team members to deliver scalable and user-friendly web solutions.",
       ],
     },

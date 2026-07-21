@@ -4,11 +4,29 @@ import { motion } from "framer-motion";
 // Placeholder images for each project (replace with real screenshots)
 import bigcommerceImg from '../assets/migration.png';
 import b2bImg from "../assets/mapping.png";
+import pimImg from "../assets/pim.jpg";
 import widgetsImg from "../assets/widgets.png";
 import skucorpImg from "../assets/skucorp.jpg";
 import psylliumImg from "../assets/psylliumlab.png";
 
 const projects = [
+  {
+  title: "PIM Product Management System",
+  description:
+    "Built a full-stack Product Information Management (PIM) system for managing and synchronizing Shopify products. Supports bulk CSV/Excel/ZIP uploads, product image management, and advanced search with secure authentication.",
+  tech: [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "Shopify API",
+    "PoatgreSQL",
+    "AWS S3",
+    "JWT"
+  ],
+  image: pimImg,
+  live: null,
+  github: null,
+},
   {
     title: "BigCommerce Product Migration Tool",
     description:

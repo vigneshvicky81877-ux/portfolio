@@ -7,20 +7,23 @@ import {
   FaPhp,
   FaWordpress,
   FaDatabase,
+  FaNodeJs,
 } from "react-icons/fa";
-import { SiJquery, SiBigcommerce } from "react-icons/si";
+import { SiJquery, SiBigcommerce,SiExpress } from "react-icons/si";
 import { motion } from "framer-motion";
 
 const skills = [
+  { name: "React.js", icon: <FaReact className="text-cyan-400" /> },
+ { name: "Node.js", icon: <FaNodeJs className="text-green-600" /> },
+  { name: "Express.js", icon: <SiExpress className="text-gray-700 dark:text-gray-300" /> },
+  { name: "JavaScript", icon: <FaJs className="text-yellow-400" /> },
+  { name: "jQuery", icon: <SiJquery className="text-blue-400" /> },
+  { name: "SQL", icon: <FaDatabase className="text-teal-500" /> },
+  { name: "PHP", icon: <FaPhp className="text-indigo-500" /> },
   { name: "HTML5", icon: <FaHtml5 className="text-orange-500" /> },
   { name: "CSS / SCSS", icon: <FaCss3Alt className="text-blue-500" /> },
-  { name: "JavaScript", icon: <FaJs className="text-yellow-400" /> },
-  { name: "React.js", icon: <FaReact className="text-cyan-400" /> },
-  { name: "jQuery", icon: <SiJquery className="text-blue-400" /> },
-  { name: "PHP", icon: <FaPhp className="text-indigo-500" /> },
   { name: "WordPress", icon: <FaWordpress className="text-sky-600" /> },
   { name: "BigCommerce", icon: <SiBigcommerce className="text-green-500" /> },
-  { name: "SQL", icon: <FaDatabase className="text-teal-500" /> },
 ];
 
 export default function Skills() {

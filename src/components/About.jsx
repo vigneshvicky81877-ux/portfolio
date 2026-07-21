@@ -55,19 +55,21 @@ export default function About() {
     >
       <div className="md:flex md:items-center md:justify-between md:min-h-[400px]">
         {/* About Text */}
-        <div className="md:w-1/2">
-          <h2 className="text-3xl md:text-4xl font-semibold mb-6">About Me</h2>
+       <div className="md:w-1/2">
+  <h2 className="text-3xl md:text-4xl font-semibold mb-6">About Me</h2>
 
-          <p className="text-gray-700 dark:text-gray-300 max-w-3xl leading-relaxed mb-4">
-            I'm Vignesh Perumal, a passionate Software Developer with nearly 3 years of experience in web development and eCommerce platform customization. I specialize in building responsive, user-friendly web applications using React.js, WordPress, and PHP, with strong hands-on experience in BigCommerce, including custom app development, widget creation, and API integrations.
-          </p>
-          <p className="text-gray-700 dark:text-gray-300 max-w-3xl leading-relaxed mb-4">
-            Throughout my career, I've worked on end-to-end development — from crafting interactive front-end interfaces with HTML, CSS/SCSS, JavaScript, jQuery and Vue.js, to developing secure and scalable back-end systems using PHP and SQL. I take pride in creating efficient, maintainable code and solutions that improve performance and user experience.
-          </p>
-          <p className="text-gray-700 dark:text-gray-300 max-w-3xl leading-relaxed mb-10">
-            I thrive in fast-paced, collaborative environments where I can continuously learn, solve real-world problems, and deliver measurable value to clients and teams. My goal is to grow as a full-stack developer while contributing to impactful, scalable digital solutions.
-          </p>
-        </div>
+  <p className="text-gray-700 dark:text-gray-300 max-w-3xl leading-relaxed mb-4">
+    I'm Vignesh Perumal, a passionate Full Stack Software Developer with 4 years of experience in web application development and eCommerce solutions. I specialize in building scalable, responsive, and user-friendly applications using React.js, Node.js, Express.js, and WordPress, with strong expertise in Shopify and BigCommerce platform customization.
+  </p>
+
+  <p className="text-gray-700 dark:text-gray-300 max-w-3xl leading-relaxed mb-4">
+    Throughout my career, I've worked on end-to-end application development from designing modern, responsive user interfaces with React.js, HTML5, CSS3/SCSS, JavaScript, jQuery, and Vue.js to developing secure RESTful APIs and backend services using Node.js, Express.js, PHP, and PostgreSQL. I have hands-on experience integrating third-party APIs, implementing authentication and authorization, and developing Product Information Management (PIM) solutions for enterprise eCommerce applications.
+  </p>
+
+  <p className="text-gray-700 dark:text-gray-300 max-w-3xl leading-relaxed mb-10">
+    I enjoy solving complex business challenges by delivering clean, maintainable, and high-performance software solutions. Passionate about continuous learning, I thrive in Agile environments where I collaborate with cross-functional teams to build innovative, scalable, and impactful digital products that enhance business growth and user experience.
+  </p>
+</div>
 
         {/* Card Display */}
         <div

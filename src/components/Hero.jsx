@@ -41,7 +41,7 @@ export default function Hero() {
       {/* Right Side — Profile Image */}
       <div className="md:w-1/2 w-full flex justify-center vignes">
         <img
-          src="/profile_image-1.JPG" // <-- Replace with your actual image path (e.g. /assets/profile.jpg)
+          src="/profile_image.jpeg" // <-- Replace with your actual image path (e.g. /assets/profile.jpg)
           alt="Vignesh Perumal"
           className="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full shadow-lg border-4 border-blue-500"
         />
